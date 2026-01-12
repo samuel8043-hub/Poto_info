@@ -1,0 +1,8 @@
+
+{
+  "name": "FaceStylist AI",
+  "description": "Transform your look into a professional IT startup persona while keeping your face intact.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
